@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt - Art Weddings</title>
+  <meta name="description" content="Kontaktirajte Art Weddings za profesionalnu vjenčanu fotografiju i videografiju. Besplatne konsultacije." />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="preloading">
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">Art <span>Weddings</span></div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Art <span>Weddings</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav_home">Početna</a></li>
+        <li><a href="about.html" data-i18n="nav_about">O nama</a></li>
+        <li><a href="services.html" data-i18n="nav_services">Usluge</a></li>
+        <li><a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Kontakt</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="bs">BS</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-label" data-i18n="contact_label">Kontakt</p>
+      <h1 class="section-title" data-i18n="contact_title">Javite nam se</h1>
+      <p class="section-subtitle" style="margin:0 auto;" data-i18n="contact_subtitle">Rado ćemo odgovoriti na sva vaša pitanja i pomoći vam u planiranju.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section-light" style="padding-top:40px;">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="fade-in">
+          <form id="contact-form">
+            <div class="form-group">
+              <label data-i18n="form_name">Ime i prezime</label>
+              <input type="text" data-i18n="form_name" required />
+            </div>
+            <div class="form-group">
+              <label data-i18n="form_email">Email adresa</label>
+              <input type="email" data-i18n="form_email" required />
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
+              <div class="form-group">
+                <label data-i18n="form_phone">Broj telefona</label>
+                <input type="tel" data-i18n="form_phone" />
+              </div>
+              <div class="form-group">
+                <label data-i18n="form_date">Datum vjenčanja</label>
+                <input type="date" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label data-i18n="form_package">Zainteresovani za</label>
+              <select>
+                <option value="photo" data-i18n="form_package_option1">Fotografija</option>
+                <option value="video" data-i18n="form_package_option2">Videografija</option>
+                <option value="combo" data-i18n="form_package_option3">Foto & Video paket</option>
+                <option value="unsure" data-i18n="form_package_option4">Nisam siguran/a</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label data-i18n="form_message">Vaša poruka</label>
+              <textarea data-i18n="form_message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" data-i18n="form_submit">Pošaljite poruku</button>
+            <div class="form-success" data-i18n="form_success">Hvala! Vaša poruka je uspješno poslana. Javit ćemo vam se uskoro.</div>
+          </form>
+        </div>
+
+        <!-- Info -->
+        <div class="contact-info fade-in">
+          <h3 data-i18n="contact_info_title">Informacije</h3>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="info-label">Telefon</div>
+              <div class="info-value" data-i18n="contact_phone">+387 61 123 456</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="info-label">Email</div>
+              <div class="info-value" data-i18n="contact_email">info@artweddings.ba</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="info-label">Adresa</div>
+              <div class="info-value" data-i18n="contact_address">Sarajevo, Bosna i Hercegovina</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="info-label" data-i18n="contact_hours_label">Radno vrijeme</div>
+              <div class="info-value" data-i18n="contact_hours">Pon - Pet: 09:00 - 18:00</div>
+            </div>
+          </div>
+
+          <div style="margin-top:40px;">
+            <h4 style="font-size:1rem; margin-bottom:16px;" data-i18n="contact_social_title">Pratite nas</h4>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+              </a>
+              <a href="#" aria-label="YouTube">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+              </a>
+              <a href="#" aria-label="TikTok">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Art <span>Weddings</span></a>
+          <p data-i18n="footer_desc">Profesionalna vjenčana fotografija i videografija. Stvaramo bezvremenske uspomene vašeg najljepšeg dana.</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer_links">Brzi linkovi</h4>
+          <div class="footer-links">
+            <a href="index.html" data-i18n="nav_home">Početna</a>
+            <a href="about.html" data-i18n="nav_about">O nama</a>
+            <a href="services.html" data-i18n="nav_services">Usluge</a>
+            <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+            <a href="contact.html" data-i18n="nav_contact">Kontakt</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer_contact">Kontakt</h4>
+          <p class="footer-contact-item" data-i18n="contact_phone">+387 61 123 456</p>
+          <p class="footer-contact-item" data-i18n="contact_email">info@artweddings.ba</p>
+          <p class="footer-contact-item" data-i18n="footer_address">Bosna i Hercegovina</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Art Weddings. <span data-i18n="footer_rights">Sva prava zadržana.</span></p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
